@@ -1,0 +1,311 @@
+{
+  "productos": [
+    {
+      "nombre": "Manzana Roja",
+      "categoria": "Frutas",
+      "precio": 2.8,
+      "stock": 150,
+      "unidad": "kg",
+      "minimoStock": 20,
+      "fechaCaducidad": "2026-02-15",
+      "imagen": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=100",
+      "id": "1"
+    },
+    {
+      "nombre": "Plátano",
+      "categoria": "Cítricos",
+      "precio": 1.8,
+      "stock": 200,
+      "unidad": "kg",
+      "minimoStock": 30,
+      "fechaCaducidad": "2026-02-10",
+      "imagen": "https://dam.cocinafacil.com.mx/wp-content/uploads/2020/10/pl%C3%A1tano.jpg",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "nombre": "Naranja",
+      "categoria": "Frutas",
+      "precio": 2,
+      "stock": 180,
+      "unidad": "kg",
+      "fechaCaducidad": "2026-02-20",
+      "imagen": "https://images.unsplash.com/photo-1547514701-42782101795e?w=100",
+      "minimoStock": 25
+    },
+    {
+      "id": "4",
+      "nombre": "Limón",
+      "categoria": "Frutas",
+      "precio": 3,
+      "stock": 100,
+      "unidad": "kg",
+      "fechaCaducidad": "2026-02-25",
+      "imagen": "https://images.unsplash.com/photo-1568569350062-ebfa3cb195df?w=100",
+      "minimoStock": 15
+    },
+    {
+      "nombre": "Uva Verde",
+      "categoria": "Frutas",
+      "precio": 4.5,
+      "stock": 243,
+      "unidad": "kg",
+      "minimoStock": 15,
+      "fechaCaducidad": "2026-02-08",
+      "imagen": "https://cdn.pixabay.com/photo/2017/08/19/20/52/grapes-2659832_960_720.jpg",
+      "id": "5"
+    },
+    {
+      "nombre": "Fresa",
+      "categoria": "Frutas",
+      "precio": 5,
+      "stock": 69,
+      "unidad": "kg",
+      "minimoStock": 10,
+      "fechaCaducidad": "2026-02-05",
+      "imagen": "https://i2.wp.com/panoramaagrario.com/wp-content/uploads/2014/08/fresa1.jpg?fit=640%2C360&ssl=1",
+      "id": "6"
+    },
+    {
+      "nombre": "Mango",
+      "categoria": "Frutas",
+      "precio": 3.5,
+      "stock": 40,
+      "unidad": "kg",
+      "minimoStock": 10,
+      "fechaCaducidad": "2026-02-12",
+      "imagen": "https://th.bing.com/th/id/R.b9a9572162d4f39da9ba36e0528585aa?rik=Hz%2bbf9D8xsvNag&pid=ImgRaw&r=0",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "nombre": "Piña",
+      "categoria": "Frutas",
+      "precio": 2,
+      "stock": 44,
+      "unidad": "pz",
+      "fechaCaducidad": "2026-02-18",
+      "imagen": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=100",
+      "minimoStock": 8
+    },
+    {
+      "id": "9",
+      "nombre": "Sandía",
+      "categoria": "Frutas",
+      "precio": 1.5,
+      "stock": 20,
+      "unidad": "kg",
+      "fechaCaducidad": "2026-02-28",
+      "imagen": "https://images.unsplash.com/photo-1563114773-84221bd62daa?w=100",
+      "minimoStock": 5
+    },
+    {
+      "nombre": "Melón",
+      "categoria": "Frutas",
+      "precio": 2.2,
+      "stock": 25,
+      "unidad": "kg",
+      "minimoStock": 5,
+      "fechaCaducidad": "2026-02-22",
+      "imagen": "https://www.gastrolabweb.com/u/fotografias/m/2021/5/27/f1280x720-13817_145492_5050.jpg",
+      "id": "10"
+    },
+    {
+      "nombre": "Pera",
+      "categoria": "Cítricos",
+      "precio": 2.8,
+      "stock": 90,
+      "unidad": "kg",
+      "minimoStock": 15,
+      "fechaCaducidad": "2026-02-14",
+      "imagen": "https://th.bing.com/th/id/R.3dcb544578ecca298a04e006ee638eb4?rik=kwJY6lHF6CHfgQ&pid=ImgRaw&r=0",
+      "id": "11"
+    },
+    {
+      "nombre": "Kiwi",
+      "categoria": "Frutas",
+      "precio": 4,
+      "stock": 70,
+      "unidad": "kg",
+      "minimoStock": 12,
+      "fechaCaducidad": "2026-02-16",
+      "imagen": "https://th.bing.com/th/id/R.543e889de0d5bc085473c07c1d53eaeb?rik=W7hJzkRQ6r%2bfdw&pid=ImgRaw&r=0",
+      "id": "12"
+    },
+    {
+      "id": "13",
+      "nombre": "Aguacate",
+      "categoria": "Frutas",
+      "precio": 3,
+      "stock": 55,
+      "unidad": "kg",
+      "fechaCaducidad": "2026-02-07",
+      "imagen": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=100",
+      "minimoStock": 10
+    },
+    {
+      "nombre": "Cereza",
+      "categoria": "Tropicales",
+      "precio": 8,
+      "stock": 40,
+      "unidad": "kg",
+      "minimoStock": 8,
+      "fechaCaducidad": "2026-02-04",
+      "imagen": "https://th.bing.com/th/id/R.b74bed898607669f51f29ee769675722?rik=REbLqO9lKUd6Cg&pid=ImgRaw&r=0",
+      "id": "14"
+    },
+    {
+      "nombre": "Papaya",
+      "categoria": "Verduras",
+      "precio": 2.5,
+      "stock": 30,
+      "unidad": "pz",
+      "minimoStock": 6,
+      "fechaCaducidad": "2026-02-11",
+      "imagen": "https://tse3.mm.bing.net/th/id/OIP.T50B3n1Mq0-T3wpICZuorgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "id": "15"
+    },
+    {
+      "nombre": "Zanahorias verdes",
+      "categoria": "Tropicales",
+      "precio": 38,
+      "stock": 4,
+      "unidad": "pz",
+      "minimoStock": 1,
+      "fechaCaducidad": "2027-01-14",
+      "imagen": "https://tse2.mm.bing.net/th/id/OIP.0pwW8wgOH5XNjKCk0RtsQwHaHH?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "id": "9b46"
+    },
+    {
+      "nombre": "Manzanas moradas",
+      "categoria": "Cítricos",
+      "precio": 348,
+      "stock": 20101,
+      "unidad": "g",
+      "minimoStock": 38,
+      "fechaCaducidad": "2026-02-19",
+      "imagen": "https://img.freepik.com/fotos-premium/manzana-morada-hoja_786255-5973.jpg",
+      "id": "afa2"
+    },
+    {
+      "nombre": "Banana azul",
+      "categoria": "Tropicales",
+      "precio": 228,
+      "stock": 3738,
+      "unidad": "g",
+      "minimoStock": 393,
+      "fechaCaducidad": "2026-02-27",
+      "imagen": "https://tse1.mm.bing.net/th/id/OIP.hdDS0AnOGUAxy2ciTphdzAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "id": "fed7"
+    }
+  ],
+  "entradas": [
+    {
+      "id": "1",
+      "productoId": 1,
+      "cantidad": 50,
+      "fecha": "2026-01-28",
+      "observaciones": "Proveedor FreshFruit"
+    },
+    {
+      "id": "2",
+      "productoId": 2,
+      "cantidad": 100,
+      "fecha": "2026-01-29",
+      "observaciones": "Proveedor Tropical"
+    },
+    {
+      "id": "3",
+      "productoId": 6,
+      "cantidad": 30,
+      "fecha": "2026-01-30",
+      "observaciones": "Proveedor Local"
+    },
+    {
+      "id": "4",
+      "productoId": 13,
+      "cantidad": 25,
+      "fecha": "2026-01-31",
+      "observaciones": "Proveedor AvocadoCorp"
+    },
+    {
+      "id": "a965",
+      "productoId": "5",
+      "cantidad": 7,
+      "fecha": "2026-01-31",
+      "observaciones": "Están bien grandesitas y verdes"
+    },
+    {
+      "id": "905d",
+      "productoId": "5",
+      "cantidad": 78,
+      "fecha": "2026-01-31",
+      "observaciones": "muy buenas uvas"
+    },
+    {
+      "id": "1384",
+      "observaciones": "post test",
+      "cantidad": 3,
+      "productoId": 1,
+      "fecha": "2026-01-31"
+    },
+    {
+      "id": "280b",
+      "productoId": "6",
+      "cantidad": 9,
+      "fecha": "2026-01-31",
+      "observaciones": "9 fresaaaaaas"
+    },
+    {
+      "id": "ba04",
+      "productoId": "5",
+      "cantidad": 78,
+      "fecha": "2026-01-31",
+      "observaciones": "queeeeeee"
+    },
+    {
+      "id": "2d9e",
+      "productoId": "8",
+      "cantidad": 9,
+      "fecha": "2026-01-31",
+      "observaciones": "no"
+    }
+  ],
+  "salidas": [
+    {
+      "id": "1",
+      "productoId": 1,
+      "cantidad": 20,
+      "fecha": "2026-01-29",
+      "cliente": "Restaurante La Casa"
+    },
+    {
+      "id": "2",
+      "productoId": 2,
+      "cantidad": 35,
+      "fecha": "2026-01-30",
+      "cliente": "Hotel Plaza"
+    },
+    {
+      "id": "3",
+      "productoId": 3,
+      "cantidad": 15,
+      "fecha": "2026-01-31",
+      "cliente": "Café Central"
+    },
+    {
+      "id": "4",
+      "productoId": 6,
+      "cantidad": 10,
+      "fecha": "2026-01-31",
+      "cliente": "Pastelería Sweet"
+    },
+    {
+      "id": "7267",
+      "productoId": "7",
+      "cantidad": 5,
+      "fecha": "2026-01-31",
+      "cliente": "Postres y Pateles Mangotes"
+    }
+  ]
+}

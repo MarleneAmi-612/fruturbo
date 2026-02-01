@@ -1,0 +1,552 @@
+/* Variables para temas */
+:root {
+  /* Palette: Verde oliva + Rosa pastel */
+  --primary: #556B2F; /* verde oliva */
+  --accent: #ec97b7;  /* rosa pastel */
+  --accent-dark: #c56e8d; /* rosa */
+  --accent-muted: rgba(247,198,217,0.18);
+  --accent-dark-muted: rgba(211,107,143,0.12);
+  --success: #6B8E23; 
+  --warning: #DAA520;
+  --muted: #708090;
+  --sider-bg: #1a1a1a;
+  --layout-bg: #0d0d0d;
+  --container-bg: #1f1f1f;
+  --text-color: #f5f5f5;
+  --text-muted: #b0b0b0;
+  --border-color: #3d3d3d;
+  --scroll-track: #1a1a1a;
+  --scroll-thumb: var(--primary);
+  --scroll-thumb-hover: #6B8E23;
+}
+
+/* Tema claro */
+[data-theme="light"] {
+  --primary: #2f8f3b;
+  --success: #2f8f3b;
+  --warning: #b57b00;
+  --muted: #a0a8ae;
+  --sider-bg: #ffffff;
+  --layout-bg: #f5f5f5;
+  --container-bg: #ffffff;
+  --text-color: #111827;
+  --text-muted: #374151; /* más contrastado en modo claro */
+  --border-color: #e6e6e6;
+  --scroll-track: #f0f0f0;
+  --scroll-thumb: #2f8f3b;
+  --scroll-thumb-hover: #3fa84a;
+}
+
+/* Forzar uso de variable en textos secundarios de Antd y clases locales */
+.ant-typography-secondary {
+  color: var(--text-muted) !important;
+}
+
+.secondary-text {
+  color: var(--text-muted);
+}
+
+/* Ajuste para que el contenido haga el scroll, no el sidebar */
+.main-content {
+  padding: 24px;
+  background: var(--layout-bg);
+  min-height: auto;
+}
+
+/* Mejorar visibilidad de estado "No data" en tema claro */
+.ant-empty-description {
+  color: var(--text-muted) !important;
+}
+
+.ant-empty-image svg path,
+.ant-empty-image svg circle,
+.ant-empty-image svg rect {
+  fill: var(--text-muted) !important;
+  stroke: var(--text-muted) !important;
+}
+
+.ant-empty-image img {
+  filter: grayscale(100%) brightness(60%);
+}
+
+/* Mensajes y notificaciones adaptables al tema */
+.ant-message .ant-message-notice .ant-message-notice-content,
+.ant-notification .ant-notification-notice .ant-notification-notice-content {
+  background: var(--container-bg) !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: none !important;
+}
+
+.ant-message .ant-message-notice .anticon,
+.ant-notification .ant-notification-notice .ant-notification-notice-message .anticon {
+  color: var(--primary) !important;
+}
+
+/* Ajustes para Alert en tema oscuro */
+body[data-theme="dark"] .ant-alert {
+  background: rgba(255,255,255,0.02) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+
+body[data-theme="dark"] .ant-alert .ant-alert-message {
+  color: var(--text-color) !important;
+  font-weight: 600;
+}
+
+body[data-theme="dark"] .ant-alert .ant-alert-description {
+  color: var(--text-muted) !important;
+}
+
+body[data-theme="dark"] .ant-alert .anticon {
+  color: var(--primary) !important;
+}
+
+/* Tipos (warning/error/success/info) con fondo sutil para mejorar contraste */
+body[data-theme="dark"] .ant-alert-warning {
+  background: rgba(218,165,32,0.06) !important;
+}
+body[data-theme="dark"] .ant-alert-warning .anticon {
+  color: var(--warning) !important;
+}
+body[data-theme="dark"] .ant-alert-error {
+  background: rgba(255,77,79,0.06) !important;
+}
+body[data-theme="dark"] .ant-alert-error .anticon {
+  color: #ff4d4f !important;
+}
+body[data-theme="dark"] .ant-alert-success {
+  background: rgba(107,142,35,0.06) !important;
+}
+body[data-theme="dark"] .ant-alert-success .anticon {
+  color: var(--success) !important;
+}
+body[data-theme="dark"] .ant-alert-info {
+  background: rgba(85,107,47,0.04) !important;
+}
+body[data-theme="dark"] .ant-alert-info .anticon {
+  color: var(--primary) !important;
+}
+
+/* Form controls and select dropdown in dark theme */
+body[data-theme="dark"] .ant-input,
+body[data-theme="dark"] .ant-input-affix-wrapper,
+body[data-theme="dark"] .ant-select-selector,
+body[data-theme="dark"] .ant-picker,
+body[data-theme="dark"] .ant-input-number,
+body[data-theme="dark"] .ant-select-selection-item,
+body[data-theme="dark"] .ant-input-textarea {
+  background: var(--container-bg) !important;
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+body[data-theme="dark"] .ant-input::placeholder,
+body[data-theme="dark"] .ant-input-affix-wrapper ::placeholder,
+body[data-theme="dark"] .ant-input-textarea::placeholder,
+body[data-theme="dark"] .ant-select-selection-placeholder {
+  color: var(--text-muted) !important;
+  opacity: 1;
+}
+
+/* Select dropdown (portal) */
+body[data-theme="dark"] .ant-select-dropdown,
+body[data-theme="dark"] .ant-select-dropdown .ant-select-item-option,
+body[data-theme="dark"] .ant-select-dropdown .ant-select-item-option-content,
+body[data-theme="dark"] .ant-select-dropdown .ant-select-item-option-active {
+  background: var(--container-bg) !important;
+  color: var(--text-color) !important;
+}
+
+body[data-theme="dark"] .ant-select-item-option-active {
+  background: rgba(85,107,47,0.08) !important;
+}
+
+body[data-theme="dark"] .ant-select-arrow,
+body[data-theme="dark"] .ant-input-suffix .anticon {
+  color: var(--text-muted) !important;
+}
+
+body[data-theme="dark"] .ant-form-item-label > label {
+  color: var(--text-color) !important;
+}
+
+body[data-theme="dark"] .ant-form-item-explain {
+  color: #ff4d4f !important; /* keep form errors visible */
+}
+
+/* Modales adaptados */
+.ant-modal-content {
+  background: var(--container-bg) !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.ant-modal-header,
+.ant-modal-footer {
+  background: var(--container-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+.ant-modal-title {
+  color: var(--text-color) !important;
+}
+
+/* Estadísticas (Statistic) en tema oscuro: hacer títulos visibles */
+body[data-theme="dark"] .ant-statistic-title {
+  color: var(--text-color) !important;
+  font-weight: 600;
+}
+
+body[data-theme="dark"] .ant-statistic-content {
+  color: var(--text-color) !important;
+}
+
+body[data-theme="dark"] .ant-statistic .ant-statistic-content-value {
+  /* respetar colores inline, si no hay usar primary */
+  color: var(--primary) !important;
+}
+
+body[data-theme="dark"] .ant-statistic .ant-statistic-title + .ant-statistic-content {
+  margin-top: 6px;
+}
+
+/* Animated green check for success modals */
+.animated-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.animated-check svg {
+  transform-origin: center center;
+  animation: pop-in 360ms cubic-bezier(.2,.9,.3,1);
+}
+
+.animated-check .check-path {
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: draw-check 420ms ease-out forwards 120ms;
+}
+
+@keyframes draw-check {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.6); opacity: 0; }
+  60% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--layout-bg);
+  color: var(--text-color);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+/* Estilos generales */
+.ant-form-item-explain {
+  color: #ff4d4f;
+}
+
+.dashboard-card {
+  background: var(--container-bg) !important;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(85, 107, 47, 0.12);
+}
+
+.stat-card {
+  background: linear-gradient(135deg, var(--container-bg) 0%, rgba(45,45,45,1) 100%);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+}
+
+.stat-card .stat-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.stat-card .stat-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.table-container {
+  background: var(--container-bg);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status-vigente {
+  background: rgba(107, 142, 35, 0.12);
+  color: var(--success);
+}
+
+.status-por-caducar {
+  background: rgba(218, 165, 32, 0.12);
+  color: var(--warning);
+}
+
+.status-caducado {
+  background: rgba(112, 128, 144, 0.12);
+  color: var(--muted);
+}
+
+.status-bajo {
+  background: rgba(218, 165, 32, 0.12);
+  color: var(--warning);
+}
+
+.status-agotado {
+  background: rgba(112, 128, 144, 0.12);
+  color: var(--muted);
+}
+
+.page-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 24px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Contraste para accesibilidad */
+.high-contrast {
+  border: 2px solid var(--primary);
+}
+
+.warning-text {
+  color: var(--warning);
+}
+
+.success-text {
+  color: var(--success);
+}
+
+.error-text {
+  color: var(--muted);
+}
+
+/* Layout del sidebar */
+.logo-container {
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.logo-container h2 {
+  color: var(--primary);
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.logo-container p {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+/* Color del trigger del sidebar (barra inferior) */
+.ant-layout-sider-trigger {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 48px !important;
+  background: var(--accent-dark) !important;
+  color: var(--container-bg) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  box-shadow: 0 -1px 0 rgba(0,0,0,0.06) !important;
+  z-index: 10 !important;
+}
+
+/* Icono en el centro con buen contraste */
+.ant-layout-sider-trigger .anticon,
+.ant-layout-sider-trigger svg {
+  color: var(--container-bg) !important;
+  fill: var(--container-bg) !important;
+  font-size: 18px !important;
+}
+
+/* Hover/focus con mayor visibilidad */
+.ant-layout-sider-trigger:hover,
+.ant-layout-sider-trigger:focus {
+  background: linear-gradient(90deg, var(--accent-dark), rgba(211,107,143,0.95)) !important;
+  transform: translateY(-1px);
+}
+
+/* Variante para tema claro: usar versión atenuada para no perder contraste */
+body[data-theme="light"] .ant-layout-sider-trigger {
+  background: var(--accent-dark-muted) !important;
+  color: var(--primary) !important;
+}
+body[data-theme="light"] .ant-layout-sider-trigger .anticon,
+body[data-theme="light"] .ant-layout-sider-trigger svg {
+  color: var(--primary) !important;
+  fill: var(--primary) !important;
+}
+
+/* use gradient placeholder that mixes olive and pastel pink */
+.logo-img.placeholder {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: var(--container-bg);
+}
+
+/* center the logo-wrap content and adjust spacing */
+.logo-wrap {
+  display: inline-block;
+  position: relative;
+  margin-bottom: 4px;
+}
+
+.logo-name {
+  color: var(--text-color);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.logo-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.04);
+}
+
+.logo-name {
+  color: var(--text-color);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.logo-wrap {
+  display: inline-block;
+  position: relative;
+}
+
+.logo-edit-btn {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+}
+
+.logo-wrap:hover .logo-edit-btn {
+  display: flex;
+}
+
+.logo-edit-btn:focus {
+  outline: 2px solid rgba(255,255,255,0.12);
+}
+
+/* Contenido principal */
+.main-content {
+  padding: 24px;
+  background: var(--layout-bg);
+  min-height: 100vh;
+}
+
+.app-header {
+  color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stat-card .stat-value {
+    font-size: 1.8rem;
+  }
+
+  .page-title {
+    font-size: 1.4rem;
+  }
+}
+
